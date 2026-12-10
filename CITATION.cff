@@ -1,13 +1,12 @@
 cff-version: 1.2.0
 message: If you use this work, please cite it using the metadata below.
-title: 'Orlov''s Equivalence for a Sextic Fourfold as an Explicit Hypothesis: a Machine-Checked
-  Lean 4 Interface'
+title: 'Orlov''s Equivalence for a Sextic Fourfold as an Explicit Hypothesis: a Machine-Checked Lean 4 Interface'
 authors:
-- family-names: Frohman
-  given-names: Benjamin Stanley
-  alias: "B.S. Frohman"
-  email: frohmanbenjamin@gmail.com
-  orcid: https://orcid.org/0009-0006-7068-3718
+  - family-names: Frohman
+    given-names: Benjamin Stanley
+    alias: "B.S. Frohman"
+    email: frohmanbenjamin@gmail.com
+    orcid: https://orcid.org/0009-0006-7068-3718
 version: v1.1.0
 doi: 10.5281/zenodo.23629478
 date-released: '2026-11-04'
@@ -18,3 +17,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.23942459
     description: "Zenodo record of Frohman_Orlov_Equivalence_VF_Conditional_2026.pdf"
+  - type: doi
+    value: 10.5281/zenodo.23629477
+    description: "Zenodo concept DOI (all versions): Orlov's Landau-Ginzburg / Calabi-Yau Equivalence on the Locked Three-Chain Sextic Fourfold V(F) in Lean 4"
+  - type: doi
+    value: 10.5281/zenodo.23942458
+    description: "Zenodo concept DOI (all versions): Orlov's Equivalence for a Sextic Fourfold as an Explicit Hypothesis: A Machine-Checked Lean 4 Interface"
