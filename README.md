@@ -16,6 +16,17 @@
 <!-- Copyright (c) 2026 Benjamin Stanley Frohman. Licensed under Apache-2.0. -->
 # Orlov equivalence on the locked sextic fourfold
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47138019708-03e17661/](certificates/kernel-certificate-run47138019708-03e17661/) holds the unmodified CI artifact from [run 47138019708](https://github.com/BenFrohman/orlov-equivalence-VF/actions/runs/47138019708) on commit `03e17661` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.34.0`
+- `Build completed successfully (3 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 12 theorems in 1 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 1 of 1 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43954489489) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `dc82d35`, `leanprover/lean4:v4.34.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **12 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 1 of 1 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/orlov-equivalence-VF/actions/runs/43938053726)).
