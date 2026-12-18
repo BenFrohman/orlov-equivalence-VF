@@ -31,7 +31,7 @@ The earlier certificate files in `certificates/` (run 43954489489) are kept unch
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `dc82d35`, `leanprover/lean4:v4.34.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **12 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 1 of 1 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/orlov-equivalence-VF/actions/runs/43938053726)).
 
-**This repository records Orlov's theorem for one host. It is not a Hodge counterexample and not a Clay Millennium disproof.**
+This repository records Orlov's theorem for one sextic fourfold host.
 
 Host:
 
